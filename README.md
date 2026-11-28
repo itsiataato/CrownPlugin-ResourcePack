@@ -3,4 +3,4 @@
 Golden Crown resource pack for CrownPlugin (MC 26.1+, pack format 97.1).
 
 - Direct download: `CrownPlugin-ResourcePack.zip`
-- SHA1: `a4d8adca184d24a25df3d4a61f6b8d04cc99024e`
+- SHA1: `c786ed82612ef8245d3f73d832a8863056db3177`
