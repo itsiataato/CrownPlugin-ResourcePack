@@ -3,4 +3,5 @@
 Golden Crown resource pack for CrownPlugin (MC 26.1+, pack format 97.1).
 
 - Direct download: `CrownPlugin-ResourcePack.zip`
-- SHA1: `c786ed82612ef8245d3f73d832a8863056db3177`
+- SHA1: `1716a1d87792772c508f548d613c6c828431a438`
+- Royal armor appearance: **Verdant Sovereign** (emerald plate, antique-gold filigree, jade accents).
